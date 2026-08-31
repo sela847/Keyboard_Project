@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# KiCad local history / autosave (see .history/README.txt)
+.history/
+
+# KiCad lock files, backups, and per-user local project settings
+*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
