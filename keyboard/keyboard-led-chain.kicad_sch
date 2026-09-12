@@ -435,6 +435,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -531,145 +670,6 @@
 			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:VCC"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VCC"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VCC\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VCC_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VCC_1_1"
-				(pin power_in line
-					(at 0 0 90)
 					(length 0)
 					(name ""
 						(effects
@@ -7633,7 +7633,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 263.525 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7654,8 +7654,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 263.525 76.72 0)
+		(property "Value" "+5V"
+			(at 263.525 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7686,7 +7686,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 263.525 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7710,7 +7710,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 94.615 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -7731,8 +7731,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 94.615 136.41 0)
+		(property "Value" "+5V"
+			(at 94.615 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7763,7 +7763,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 94.615 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8297,7 +8297,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 480.695 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -8318,8 +8318,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 480.695 76.72 0)
+		(property "Value" "+5V"
+			(at 480.695 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8350,7 +8350,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 480.695 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8462,7 +8462,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 40.005 176.53 0)
 		(unit 1)
 		(body_style 1)
@@ -8483,8 +8483,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 40.005 171.97 0)
+		(property "Value" "+5V"
+			(at 40.005 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8515,7 +8515,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 40.005 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -8620,7 +8620,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 311.785 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -8641,8 +8641,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 311.785 106.565 0)
+		(property "Value" "+5V"
+			(at 311.785 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8673,7 +8673,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 311.785 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -8774,7 +8774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 70.485 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -8795,8 +8795,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 70.485 46.875 0)
+		(property "Value" "+5V"
+			(at 70.485 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8827,7 +8827,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 70.485 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -8932,7 +8932,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 191.135 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -8953,8 +8953,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 191.135 136.41 0)
+		(property "Value" "+5V"
+			(at 191.135 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8985,7 +8985,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 191.135 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -9336,7 +9336,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 215.265 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -9357,8 +9357,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 215.265 136.41 0)
+		(property "Value" "+5V"
+			(at 215.265 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9389,7 +9389,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 215.265 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -9908,7 +9908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 142.875 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -9929,8 +9929,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 142.875 106.565 0)
+		(property "Value" "+5V"
+			(at 142.875 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9961,7 +9961,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 142.875 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -10238,7 +10238,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 191.135 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -10259,8 +10259,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 191.135 76.72 0)
+		(property "Value" "+5V"
+			(at 191.135 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10291,7 +10291,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 191.135 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10480,7 +10480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 432.435 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -10501,8 +10501,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 432.435 106.565 0)
+		(property "Value" "+5V"
+			(at 432.435 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10533,7 +10533,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 432.435 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -10891,7 +10891,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 263.525 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -10912,8 +10912,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 263.525 46.875 0)
+		(property "Value" "+5V"
+			(at 263.525 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10944,7 +10944,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 263.525 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -11380,7 +11380,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 142.875 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -11401,8 +11401,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 142.875 136.41 0)
+		(property "Value" "+5V"
+			(at 142.875 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11433,7 +11433,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 142.875 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -11949,7 +11949,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 46.355 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -11970,8 +11970,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 46.355 106.565 0)
+		(property "Value" "+5V"
+			(at 46.355 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12002,7 +12002,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 46.355 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -12026,7 +12026,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 480.695 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -12047,8 +12047,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 480.695 136.41 0)
+		(property "Value" "+5V"
+			(at 480.695 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12079,7 +12079,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 480.695 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -12345,7 +12345,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 167.005 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -12366,8 +12366,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 167.005 76.72 0)
+		(property "Value" "+5V"
+			(at 167.005 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12398,7 +12398,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 167.005 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12422,7 +12422,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 528.955 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -12443,8 +12443,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 528.955 46.875 0)
+		(property "Value" "+5V"
+			(at 528.955 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12475,7 +12475,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 528.955 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -12826,7 +12826,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 118.745 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -12847,8 +12847,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 118.745 46.875 0)
+		(property "Value" "+5V"
+			(at 118.745 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12879,7 +12879,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 118.745 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -13211,7 +13211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 94.615 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -13232,8 +13232,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 94.615 46.875 0)
+		(property "Value" "+5V"
+			(at 94.615 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13264,7 +13264,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 94.615 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -13365,7 +13365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 335.915 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -13386,8 +13386,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 335.915 106.565 0)
+		(property "Value" "+5V"
+			(at 335.915 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13418,7 +13418,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 335.915 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -13695,7 +13695,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 191.135 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -13716,8 +13716,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 191.135 106.565 0)
+		(property "Value" "+5V"
+			(at 191.135 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13748,7 +13748,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 191.135 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -14819,7 +14819,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 360.045 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -14840,8 +14840,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 360.045 106.565 0)
+		(property "Value" "+5V"
+			(at 360.045 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14872,7 +14872,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 360.045 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -15072,7 +15072,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 215.265 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -15093,8 +15093,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 215.265 76.72 0)
+		(property "Value" "+5V"
+			(at 215.265 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15125,7 +15125,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 215.265 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -16078,7 +16078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 528.955 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -16099,8 +16099,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 528.955 106.565 0)
+		(property "Value" "+5V"
+			(at 528.955 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16131,7 +16131,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 528.955 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -16232,7 +16232,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 191.135 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -16253,8 +16253,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 191.135 46.875 0)
+		(property "Value" "+5V"
+			(at 191.135 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16285,7 +16285,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 191.135 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -16397,7 +16397,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 360.045 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -16418,8 +16418,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 360.045 76.72 0)
+		(property "Value" "+5V"
+			(at 360.045 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16450,7 +16450,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 360.045 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -17454,7 +17454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 504.825 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -17475,8 +17475,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 504.825 46.875 0)
+		(property "Value" "+5V"
+			(at 504.825 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17507,7 +17507,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 504.825 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -17531,7 +17531,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 70.485 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -17552,8 +17552,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 70.485 136.41 0)
+		(property "Value" "+5V"
+			(at 70.485 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17584,7 +17584,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 70.485 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -17608,7 +17608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 142.875 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -17629,8 +17629,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 142.875 46.875 0)
+		(property "Value" "+5V"
+			(at 142.875 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17661,7 +17661,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 142.875 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -17685,7 +17685,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 335.915 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -17706,8 +17706,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 335.915 46.875 0)
+		(property "Value" "+5V"
+			(at 335.915 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17738,7 +17738,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 335.915 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -17762,7 +17762,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 432.435 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -17783,8 +17783,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 432.435 46.875 0)
+		(property "Value" "+5V"
+			(at 432.435 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17815,7 +17815,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 432.435 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -18312,7 +18312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 504.825 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -18333,8 +18333,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 504.825 76.72 0)
+		(property "Value" "+5V"
+			(at 504.825 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18365,7 +18365,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 504.825 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -18565,7 +18565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 408.305 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -18586,8 +18586,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 408.305 46.875 0)
+		(property "Value" "+5V"
+			(at 408.305 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18618,7 +18618,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 408.305 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -18807,7 +18807,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 456.565 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -18828,8 +18828,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 456.565 76.72 0)
+		(property "Value" "+5V"
+			(at 456.565 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18860,7 +18860,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 456.565 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -18884,7 +18884,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 46.355 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -18905,8 +18905,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 46.355 76.72 0)
+		(property "Value" "+5V"
+			(at 46.355 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18937,7 +18937,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 46.355 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19042,7 +19042,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 456.565 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -19063,8 +19063,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 456.565 46.875 0)
+		(property "Value" "+5V"
+			(at 456.565 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19095,7 +19095,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 456.565 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -19119,7 +19119,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 335.915 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -19140,8 +19140,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 335.915 76.72 0)
+		(property "Value" "+5V"
+			(at 335.915 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19172,7 +19172,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 335.915 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19365,7 +19365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 311.785 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -19386,8 +19386,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 311.785 46.875 0)
+		(property "Value" "+5V"
+			(at 311.785 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19418,7 +19418,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 311.785 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -19519,7 +19519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 384.175 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -19540,8 +19540,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 384.175 46.875 0)
+		(property "Value" "+5V"
+			(at 384.175 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19572,7 +19572,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 384.175 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -19926,7 +19926,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 142.875 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -19947,8 +19947,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 142.875 76.72 0)
+		(property "Value" "+5V"
+			(at 142.875 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19979,7 +19979,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 142.875 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -20238,7 +20238,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 432.435 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -20259,8 +20259,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 432.435 136.41 0)
+		(property "Value" "+5V"
+			(at 432.435 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20291,7 +20291,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 432.435 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -20480,7 +20480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 311.785 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -20501,8 +20501,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 311.785 136.41 0)
+		(property "Value" "+5V"
+			(at 311.785 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20533,7 +20533,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 311.785 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -20557,7 +20557,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 239.395 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -20578,8 +20578,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 239.395 76.72 0)
+		(property "Value" "+5V"
+			(at 239.395 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20610,7 +20610,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 239.395 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -21281,7 +21281,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 70.485 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -21302,8 +21302,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 70.485 76.72 0)
+		(property "Value" "+5V"
+			(at 70.485 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21334,7 +21334,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 70.485 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -21435,7 +21435,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 480.695 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -21456,8 +21456,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 480.695 46.875 0)
+		(property "Value" "+5V"
+			(at 480.695 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21488,7 +21488,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 480.695 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -21670,7 +21670,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 46.355 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -21691,8 +21691,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 46.355 136.41 0)
+		(property "Value" "+5V"
+			(at 46.355 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21723,7 +21723,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 46.355 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -22063,7 +22063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 287.655 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -22084,8 +22084,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 287.655 106.565 0)
+		(property "Value" "+5V"
+			(at 287.655 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22116,7 +22116,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 287.655 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -22140,7 +22140,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 70.485 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -22161,8 +22161,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 70.485 106.565 0)
+		(property "Value" "+5V"
+			(at 70.485 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22193,7 +22193,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 70.485 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -22540,7 +22540,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 504.825 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -22561,8 +22561,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 504.825 106.565 0)
+		(property "Value" "+5V"
+			(at 504.825 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22593,7 +22593,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 504.825 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -22698,7 +22698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 408.305 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -22719,8 +22719,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 408.305 136.41 0)
+		(property "Value" "+5V"
+			(at 408.305 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22751,7 +22751,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 408.305 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -22863,7 +22863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 456.565 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -22884,8 +22884,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 456.565 136.41 0)
+		(property "Value" "+5V"
+			(at 456.565 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22916,7 +22916,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 456.565 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -23263,7 +23263,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 263.525 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -23284,8 +23284,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 263.525 106.565 0)
+		(property "Value" "+5V"
+			(at 263.525 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23316,7 +23316,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 263.525 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -23421,7 +23421,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 287.655 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -23442,8 +23442,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 287.655 136.41 0)
+		(property "Value" "+5V"
+			(at 287.655 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23474,7 +23474,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 287.655 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -23828,7 +23828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 239.395 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -23849,8 +23849,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 239.395 106.565 0)
+		(property "Value" "+5V"
+			(at 239.395 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23881,7 +23881,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 239.395 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -23982,7 +23982,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 432.435 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -24003,8 +24003,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 432.435 76.72 0)
+		(property "Value" "+5V"
+			(at 432.435 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24035,7 +24035,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 432.435 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -24801,7 +24801,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 239.395 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -24822,8 +24822,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 239.395 46.875 0)
+		(property "Value" "+5V"
+			(at 239.395 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24854,7 +24854,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 239.395 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -25121,7 +25121,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 167.005 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -25142,8 +25142,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 167.005 106.565 0)
+		(property "Value" "+5V"
+			(at 167.005 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25174,7 +25174,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 167.005 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -25525,7 +25525,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 118.745 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -25546,8 +25546,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 118.745 76.72 0)
+		(property "Value" "+5V"
+			(at 118.745 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25578,7 +25578,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 118.745 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -25690,7 +25690,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 263.525 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -25711,8 +25711,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 263.525 136.41 0)
+		(property "Value" "+5V"
+			(at 263.525 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25743,7 +25743,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 263.525 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25844,7 +25844,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 215.265 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -25865,8 +25865,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 215.265 106.565 0)
+		(property "Value" "+5V"
+			(at 215.265 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25897,7 +25897,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 215.265 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -26090,7 +26090,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 335.915 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -26111,8 +26111,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 335.915 136.41 0)
+		(property "Value" "+5V"
+			(at 335.915 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26143,7 +26143,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 335.915 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26167,7 +26167,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 360.045 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -26188,8 +26188,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 360.045 46.875 0)
+		(property "Value" "+5V"
+			(at 360.045 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26220,7 +26220,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 360.045 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -26564,7 +26564,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 408.305 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -26585,8 +26585,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 408.305 76.72 0)
+		(property "Value" "+5V"
+			(at 408.305 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26617,7 +26617,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 408.305 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -26641,7 +26641,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 287.655 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -26662,8 +26662,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 287.655 46.875 0)
+		(property "Value" "+5V"
+			(at 287.655 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26694,7 +26694,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 287.655 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -26718,7 +26718,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 167.005 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -26739,8 +26739,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 167.005 46.875 0)
+		(property "Value" "+5V"
+			(at 167.005 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26771,7 +26771,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 167.005 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -27041,7 +27041,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 311.785 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -27062,8 +27062,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 311.785 76.72 0)
+		(property "Value" "+5V"
+			(at 311.785 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27094,7 +27094,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 311.785 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -27118,7 +27118,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 384.175 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -27139,8 +27139,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 384.175 106.565 0)
+		(property "Value" "+5V"
+			(at 384.175 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27171,7 +27171,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 384.175 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -27283,7 +27283,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 46.355 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -27304,8 +27304,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 46.355 46.875 0)
+		(property "Value" "+5V"
+			(at 46.355 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27336,7 +27336,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 46.355 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -27518,7 +27518,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 118.745 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -27539,8 +27539,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 118.745 136.41 0)
+		(property "Value" "+5V"
+			(at 118.745 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27571,7 +27571,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 118.745 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -28084,7 +28084,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 94.615 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -28105,8 +28105,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 94.615 106.565 0)
+		(property "Value" "+5V"
+			(at 94.615 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28137,7 +28137,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 94.615 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -28646,7 +28646,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 287.655 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -28667,8 +28667,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 287.655 76.72 0)
+		(property "Value" "+5V"
+			(at 287.655 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28699,7 +28699,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 287.655 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -29370,7 +29370,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 118.745 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -29391,8 +29391,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 118.745 106.565 0)
+		(property "Value" "+5V"
+			(at 118.745 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29423,7 +29423,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 118.745 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -29524,7 +29524,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 456.565 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -29545,8 +29545,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 456.565 106.565 0)
+		(property "Value" "+5V"
+			(at 456.565 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29577,7 +29577,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 456.565 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -29763,7 +29763,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 167.005 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -29784,8 +29784,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 167.005 136.41 0)
+		(property "Value" "+5V"
+			(at 167.005 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29816,7 +29816,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 167.005 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -30093,7 +30093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 239.395 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -30114,8 +30114,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 239.395 136.41 0)
+		(property "Value" "+5V"
+			(at 239.395 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30146,7 +30146,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 239.395 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -30434,7 +30434,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 360.045 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -30455,8 +30455,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 360.045 136.41 0)
+		(property "Value" "+5V"
+			(at 360.045 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30487,7 +30487,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 360.045 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -30665,7 +30665,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 94.615 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -30686,8 +30686,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 94.615 76.72 0)
+		(property "Value" "+5V"
+			(at 94.615 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30718,7 +30718,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 94.615 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -31560,7 +31560,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 384.175 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -31581,8 +31581,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 384.175 136.41 0)
+		(property "Value" "+5V"
+			(at 384.175 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31613,7 +31613,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 384.175 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -33638,7 +33638,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 480.695 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -33659,8 +33659,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 480.695 106.565 0)
+		(property "Value" "+5V"
+			(at 480.695 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33691,7 +33691,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 480.695 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -33884,7 +33884,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 215.265 51.435 0)
 		(unit 1)
 		(body_style 1)
@@ -33905,8 +33905,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 215.265 46.875 0)
+		(property "Value" "+5V"
+			(at 215.265 47.879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33937,7 +33937,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 215.265 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -33961,7 +33961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 408.305 111.125 0)
 		(unit 1)
 		(body_style 1)
@@ -33982,8 +33982,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 408.305 106.565 0)
+		(property "Value" "+5V"
+			(at 408.305 107.569 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34014,7 +34014,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 408.305 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -34038,7 +34038,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 528.955 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -34059,8 +34059,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 528.955 76.72 0)
+		(property "Value" "+5V"
+			(at 528.955 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34091,7 +34091,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 528.955 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -34115,7 +34115,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
+		(lib_id "power:+5V")
 		(at 384.175 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -34136,8 +34136,8 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
-			(at 384.175 76.72 0)
+		(property "Value" "+5V"
+			(at 384.175 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34168,7 +34168,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
 			(at 384.175 81.28 0)
 			(hide yes)
 			(show_name no)

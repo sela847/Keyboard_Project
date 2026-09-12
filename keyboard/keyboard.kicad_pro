@@ -535,7 +535,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 100,
     "annotation": {
       "method": 0,
       "sort_order": 0
@@ -662,14 +662,9 @@
         "filename": "keyboard.kicad_sch",
         "name": "Root",
         "uuid": "d016af51-3950-4743-ae3d-0132983614fe"
-      },
-      {
-        "filename": "mcu.kicad_sch",
-        "name": "MCU",
-        "uuid": "e066bb30-92be-4291-9cd1-4d0eb264c0c4"
       }
     ],
-    "used_designators": "SW83-84,R6-10,Y2,U1,U5-8,F2,C83-91,#PWR167-170,J1,J3-4",
+    "used_designators": "SW83-84,SW101-102,R6-10,R101-109,Y2,Y101,U1,U5-8,U101-104,F2,F101,C83-91,C101-112,#PWR167-196,J1,J3-4,J101-103",
     "variants": []
   },
   "sheets": [
@@ -684,10 +679,6 @@
     [
       "e453dc0e-c792-4ae8-a5bc-47bb7f9e51ce",
       "Led Chain"
-    ],
-    [
-      "e066bb30-92be-4291-9cd1-4d0eb264c0c4",
-      "MCU"
     ],
     [
       "d6ebbf5a-2c3c-4f69-96c7-9d426be36e43",
