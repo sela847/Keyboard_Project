@@ -4548,6 +4548,30 @@
 			)
 		)
 	)
+	(global_label "ENC_A"
+		(shape input)
+		(at 246.38 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "320bf459-1370-43b1-8699-03867d1267d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ROW3"
 		(shape input)
 		(at 228.6 96.52 0)
@@ -4740,6 +4764,30 @@
 			)
 		)
 	)
+	(global_label "ROW0"
+		(shape input)
+		(at 266.7 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e6d3abb-dee3-4bca-8487-79132b974540")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "COL0"
 		(shape input)
 		(at 25.4 140.97 270)
@@ -4777,6 +4825,30 @@
 		(uuid "8adc28c5-2458-4b5d-a0ff-61e9e236e96b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.8491 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "ENC_B"
+		(shape input)
+		(at 246.38 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a005a83d-91aa-4c24-b529-a28d356751ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.5 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,6 +5089,54 @@
 		(uuid "ed7d930e-8b5e-4407-8a63-0683a97f6e7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 95.3491 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COL15"
+		(shape input)
+		(at 261.62 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8c47ef0-2413-4a65-a2bd-389e2012f8d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 246.38 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f97c063e-77da-432f-90ba-112dac7c09fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.5 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7183,6 +7303,95 @@
 			(project "keyboard"
 				(path "/d016af51-3950-4743-ae3d-0132983614fe/45b1c1c4-52d9-4d19-8465-905662e1c00a"
 					(reference "D46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:RotaryEncoder_Switch")
+		(at 254 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23ec46c4-d7e3-4f2a-b15b-e7bd76fc2371")
+		(property "Reference" "ROT1"
+			(at 254 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-various:ROT_Alps_EC11E-Switch"
+			(at 254 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "6b01ba4a-4232-40dc-b46a-5539d383b691")
+		)
+		(pin "B"
+			(uuid "cd102a22-870f-4c07-9c70-e2285f48f1d4")
+		)
+		(pin "C"
+			(uuid "136faf4c-7406-4e9d-bac4-9b550f21e601")
+		)
+		(pin "S1"
+			(uuid "a6a7e044-49eb-47b3-a75a-832b0dfe4504")
+		)
+		(pin "S2"
+			(uuid "dead4479-cd3d-4142-bf2e-4ba1723af57d")
+		)
+		(instances
+			(project "keyboard"
+				(path "/d016af51-3950-4743-ae3d-0132983614fe/45b1c1c4-52d9-4d19-8465-905662e1c00a"
+					(reference "ROT1")
 					(unit 1)
 				)
 			)
@@ -18002,6 +18211,108 @@
 	)
 	(symbol
 		(lib_id "Device:D_Small")
+		(at 264.16 40.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2f033b1-780f-4dd7-85e2-adb39b60b6da")
+		(property "Reference" "D83"
+			(at 264.16 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 264.16 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 264.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 264.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 264.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e09e48a5-a037-48ac-b429-22d7b5cea9d9")
+		)
+		(pin "2"
+			(uuid "711c4f45-1eb6-4abc-a74f-5a0a104c0b0e")
+		)
+		(instances
+			(project "keyboard"
+				(path "/d016af51-3950-4743-ae3d-0132983614fe/45b1c1c4-52d9-4d19-8465-905662e1c00a"
+					(reference "D83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
 		(at 133.35 72.39 90)
 		(unit 1)
 		(body_style 1)
@@ -20277,317 +20588,6 @@
 					(reference "SW16")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:RotaryEncoder_Switch")
-		(at 254.0 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "23ec46c4-d7e3-4f2a-b15b-e7bd76fc2371")
-		(property "Reference" "ROT1"
-			(at 254.0 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RotaryEncoder_Switch"
-			(at 254.0 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-various:ROT_Alps_EC11E-Switch"
-			(at 254.0 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254.0 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 254.0 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A"
-			(uuid "6b01ba4a-4232-40dc-b46a-5539d383b691")
-		)
-		(pin "B"
-			(uuid "cd102a22-870f-4c07-9c70-e2285f48f1d4")
-		)
-		(pin "C"
-			(uuid "136faf4c-7406-4e9d-bac4-9b550f21e601")
-		)
-		(pin "S1"
-			(uuid "a6a7e044-49eb-47b3-a75a-832b0dfe4504")
-		)
-		(pin "S2"
-			(uuid "dead4479-cd3d-4142-bf2e-4ba1723af57d")
-		)
-		(instances
-			(project "keyboard"
-				(path "/d016af51-3950-4743-ae3d-0132983614fe/45b1c1c4-52d9-4d19-8465-905662e1c00a"
-					(reference "ROT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Small")
-		(at 264.16 40.64 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2f033b1-780f-4dd7-85e2-adb39b60b6da")
-		(property "Reference" "D83"
-			(at 264.16 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 264.16 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 264.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 264.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 264.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 264.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e09e48a5-a037-48ac-b429-22d7b5cea9d9")
-		)
-		(pin "2"
-			(uuid "711c4f45-1eb6-4abc-a74f-5a0a104c0b0e")
-		)
-		(instances
-			(project "keyboard"
-				(path "/d016af51-3950-4743-ae3d-0132983614fe/45b1c1c4-52d9-4d19-8465-905662e1c00a"
-					(reference "D83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "ENC_A"
-		(shape input)
-		(at 246.38 35.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "320bf459-1370-43b1-8699-03867d1267d7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.5 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ENC_B"
-		(shape input)
-		(at 246.38 40.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a005a83d-91aa-4c24-b529-a28d356751ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.5 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 246.38 38.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f97c063e-77da-432f-90ba-112dac7c09fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "COL15"
-		(shape input)
-		(at 261.62 35.56 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f8c47ef0-2413-4a65-a2bd-389e2012f8d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.5 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ROW0"
-		(shape input)
-		(at 266.7 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6e6d3abb-dee3-4bca-8487-79132b974540")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.58 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
