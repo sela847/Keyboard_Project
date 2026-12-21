@@ -21416,37 +21416,39 @@
 		)
 	)
 	(footprint "Diode_SMD:D_SOD-123F"
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(uuid "63077a9a-9121-4725-847d-ef77de06b2cf")
 		(at 308 4)
 		(descr "D_SOD-123F")
 		(tags "D_SOD-123F")
 		(property "Reference" "D83"
 			(at -0.127 -1.905 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "dc9aae1d-3619-4a30-bb62-095d958bcc88")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "D"
 			(at 0 2.1 0)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "a120c345-67d9-4d5b-8f91-71b4c28a0e5d")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
 			(uuid "f587275e-a428-4c0f-90e5-7194d5e1865b")
 			(effects
@@ -21454,12 +21456,13 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
 			(uuid "75fd269f-4a99-40e0-839e-794633a2c3d3")
 			(effects
@@ -21467,12 +21470,13 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Sim.Device" "D"
 			(at 0 0 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
 			(uuid "18628d45-3edd-4735-9aea-c9260f7fc001")
 			(effects
@@ -21480,12 +21484,13 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(hide yes)
 			(uuid "1aab1ded-1b1f-45ec-ba2e-ba48ea981678")
 			(effects
@@ -21493,6 +21498,7 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
@@ -21514,7 +21520,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6298d6c6-9693-4c9f-9dbd-cf472ea5be06")
 		)
 		(fp_line
@@ -21524,7 +21530,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "eb1c9f2a-956f-4550-baa9-300400c8880b")
 		)
 		(fp_line
@@ -21534,7 +21540,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "974cadfd-922f-4a2b-8599-9cc41ebf35f6")
 		)
 		(fp_line
@@ -21544,7 +21550,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(layer "F.CrtYd")
+			(layer "B.CrtYd")
 			(uuid "25bed111-1bf7-464a-8024-0a740ed2e0a8")
 		)
 		(fp_line
@@ -21554,7 +21560,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(layer "F.CrtYd")
+			(layer "B.CrtYd")
 			(uuid "6509f7e6-e280-4184-a3e5-2a92b5ba8e3a")
 		)
 		(fp_line
@@ -21564,7 +21570,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(layer "F.CrtYd")
+			(layer "B.CrtYd")
 			(uuid "56fd148d-37bd-4555-96e6-a5db61be4f96")
 		)
 		(fp_line
@@ -21574,7 +21580,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(layer "F.CrtYd")
+			(layer "B.CrtYd")
 			(uuid "0a6b2936-bae9-4bda-93cf-f03582cc16ed")
 		)
 		(fp_line
@@ -21584,7 +21590,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "a00f6942-51bb-435f-83f3-90546d3efbba")
 		)
 		(fp_line
@@ -21594,7 +21600,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "95db5e3f-0888-44c7-8e92-02d28b6248a1")
 		)
 		(fp_line
@@ -21604,7 +21610,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "5f1e10c1-f38c-4919-8812-bffe76a6ffca")
 		)
 		(fp_line
@@ -21614,7 +21620,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "874c8a9f-a7ba-46c0-a2e6-d45f9a535bef")
 		)
 		(fp_line
@@ -21624,7 +21630,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "f9d1a3c2-8f7a-4cee-8266-80ba8a5a13eb")
 		)
 		(fp_line
@@ -21634,7 +21640,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "ef8bfae4-9a11-4797-8967-7142da70ec4f")
 		)
 		(fp_line
@@ -21644,7 +21650,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "00cd438b-1efe-4d74-a9ce-fa7c201acf82")
 		)
 		(fp_line
@@ -21654,7 +21660,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "3e5ba272-6375-4808-84c0-36c9bc163e8c")
 		)
 		(fp_line
@@ -21664,7 +21670,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "7e0c278c-1bca-4ee2-b680-3870c381a7c8")
 		)
 		(fp_line
@@ -21674,7 +21680,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "3c1ed214-a927-40ee-bb25-6dae8cf1789d")
 		)
 		(fp_line
@@ -21684,24 +21690,25 @@
 				(width 0.1)
 				(type solid)
 			)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "b5ef10a0-e097-4a42-b932-ce2a25c37260")
 		)
 		(fp_text user "${REFERENCE}"
 			(at -0.127 -1.905 0)
-			(layer "F.Fab")
+			(layer "B.Fab")
 			(uuid "0a843cdc-f55d-4c7d-8c0f-d84149058a75")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" smd roundrect
 			(at -1.4 0)
 			(size 1.1 1.1)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2272727273)
 			(net "ROW0")
 			(pinfunction "K_1")
@@ -21711,7 +21718,7 @@
 		(pad "2" smd roundrect
 			(at 1.4 0)
 			(size 1.1 1.1)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2272727273)
 			(net "Net-(D83-A)")
 			(pinfunction "A_2")
@@ -25243,7 +25250,7 @@
 				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9")
 			)
 		)
-		(attr through_hole exclude_from_pos_files dnp)
+		(attr through_hole exclude_from_pos_files dnp exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -30366,6 +30373,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2 0)
@@ -31268,6 +31276,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2 0)
@@ -41388,6 +41397,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2 0)
@@ -58469,6 +58479,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2 0)
