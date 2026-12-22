@@ -628,7 +628,7 @@
       "netlist": "",
       "plot": "",
       "pos_files": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "keyboard.dsn",
       "step": "",
       "svg": "",
       "vrml": ""
